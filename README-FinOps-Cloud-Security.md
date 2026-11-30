@@ -9,7 +9,7 @@ A paper and a working playbook on the economics of cloud security: how applicati
 | `paper/` | `The_Economics_of_Cloud_Security.docx` | The paper. Explains why security cost behaves differently from other cloud cost, and what FinOps practitioners can do about it. |
 | `playbook/` | `FinOps_for_Cloud_Security_Playbook.docx` | The playbook. Step-by-step plays for forecasting demand, reconciling coverage and keeping it current. |
 | `templates/` | `T1`, `T2`, `T3` workbooks | The working files the playbook asks you to fill in, each with a completed example. | 
-| `supplement-plays/` | `Supplemental-Play-Security-Investment-Renewal`, `Supplemental-Play-Logging-Retention-Migration`, `Supplemental-Play-Financial-Exposure-and-Incidents` workbooks | Three primary related plays are contained in the Playbook, these supplements provide guidance for renewal planning, logging as a significant security-related expense, and details of how cybersecurity incidents are cost-modeled. |
+| `supplement-plays/` | `Supplemental-Play-Security-Investment-Renewal`, `Supplemental-Play-Logging-Retention-Migration`, `Supplemental-Play-Financial-Exposure-and-Incidents` | Three primary related plays are contained in the Playbook, these supplements provide guidance for renewal planning, logging as a significant security-related expense, and details of how cybersecurity incidents are cost-modeled. |
 |`internal-use/` | `FinOps-Playbook-Internal-Metadata`, `FinOps-Paper-Internal-Metadata` | These are intended for the FinOps Foundation to place these files in the path of the most relevant readers, and for readers to assign relevance for their organization. |
 
 The playbook is self-contained. You can run it without reading the paper, and read the paper without running the playbook.
