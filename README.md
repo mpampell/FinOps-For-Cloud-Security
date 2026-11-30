@@ -1,2 +1,2 @@
 # FinOps-Cloud-Security
-Paper and working playbook on the economics of cloud security: forecast shared security service demand, reconcile protection coverage against licenses, and keep both current as applications change. Includes templates for running the playbook. FinOps Professional Certification project
+Practical resources for integrating FinOps and cloud security throughout the application lifecycle. Includes a research paper, practitioner playbook and editable financial modeling templates for security service demand, protection coverage and licensing optimization.
